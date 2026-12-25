@@ -1,0 +1,4 @@
+Boundaries:testEnrollmentBoundary() (gas: 55786)
+Suite:invariantAccounting() (runs: 64, calls: 2048, reverts: 1366)
+Suite:testFuzzExit(uint64) (runs: 1000, μ: 91858, ~: 91862)
+Suite:testWorkflow() (gas: 148432)
